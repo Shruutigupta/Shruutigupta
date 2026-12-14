@@ -6,7 +6,6 @@
   <a href="https://www.spinny.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/SDE-Spinny-2ea44f?style=flat" alt="SDE at Spinny"></a>
   <a href="https://www.linkedin.com/in/shruutiguptaa/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Based%20in-Gurugram%2C%20India-555?style=flat" alt="Gurugram, India"></a>
   <a href="https://www.lpu.in" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MCA-LPU%20·%20CGPA%209.0-8A2BE2?style=flat" alt="MCA, LPU"></a>
-  <a href="https://github.com/Shruutigupta" target="_blank" rel="noreferrer"><img src="https://komarev.com/ghpvc/?username=Shruutigupta&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"></a>
 </p>
 
 I'm a backend engineer with **~2 years** of experience designing, owning and running **production systems** in Python, Django, DRF, Celery and MongoDB at **consumer scale** (millions of orders and leads), plus hands-on **LLM / RAG** work.
