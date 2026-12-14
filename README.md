@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Shruti Gupta 👋</h1>
-<h3 align="center">Backend Engineer @ Spinny · Python · Django · DRF · Celery · MongoDB · Applied LLM/RAG</h3>
+<h3 align="center">Software Engineer @ Spinny · Python · Django · DRF · Celery · MongoDB · Applied LLM/RAG</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shruutiguptaa/"><img src="https://img.shields.io/badge/LinkedIn-shruutiguptaa-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"></a>
