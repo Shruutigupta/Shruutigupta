@@ -77,6 +77,13 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
   <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48" /></a>
   <a href="https://gitlab.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=gitlab" alt="GitLab" title="GitLab" width="48" height="48" /></a>
   <a href="https://www.postman.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="48" height="48" /></a>
+  <br/>
+  <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="48" height="48" /></a>
+  <a href="https://www.django-rest-framework.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/djangorest/djangorest-original.svg" alt="Django REST Framework" title="Django REST Framework" width="48" height="48" /></a>
+  <a href="https://docs.celeryq.dev" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/celery" alt="Celery" title="Celery" width="48" height="48" /></a>
+  <a href="https://ollama.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/808080" alt="Ollama" title="Ollama" width="48" height="48" /></a>
+  <a href="https://playwright.dev" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="48" height="48" /></a>
+  <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="48" height="48" /></a>
 </p>
 
 | Area | Tools |
