@@ -1,42 +1,59 @@
 <h1 align="center">Hi, I'm Shruti Gupta 👋</h1>
-<h3 align="center">Backend Developer · Python · Django REST Framework · Applied AI</h3>
+<h3 align="center">Backend Engineer @ Spinny (GoMechanic) · Python · Django · DRF · Celery · MongoDB · Applied LLM/RAG</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shruutiguptaa/"><img src="https://img.shields.io/badge/LinkedIn-shruutiguptaa-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Based%20in-Noida%2C%20India-555?style=flat" alt="Noida, India">
-  <img src="https://img.shields.io/badge/Backend%20Developer-Realcoderz-2ea44f?style=flat" alt="Realcoderz">
+  <img src="https://img.shields.io/badge/SDE-Spinny%20(GoMechanic)-2ea44f?style=flat" alt="SDE at Spinny">
+  <img src="https://img.shields.io/badge/Based%20in-Gurugram%2C%20India-555?style=flat" alt="Gurugram, India">
+  <img src="https://img.shields.io/badge/MCA-LPU%20·%20CGPA%209.0-8A2BE2?style=flat" alt="MCA, LPU">
 </p>
 
-I build **production-grade backends** with Python and Django: secure REST APIs, clean data models and automation that removes manual work.
-Lately I've been adding **LLMs and retrieval (RAG)** to those backends, so HR teams can parse resumes and query their own data in plain English.
+I'm a backend engineer with **~2 years** of experience designing, owning and running **production systems** in Python, Django, DRF, Celery and MongoDB at **consumer scale** (millions of orders and leads), plus hands-on **LLM / RAG** work.
+
+I care about the things that keep production calm: **idempotency and concurrency control**, **backward-compatible APIs**, **safe data migrations**, and **data-driven root-cause debugging**.
+
+---
+
+## 💼 Experience
+
+**Software Development Engineer, Spinny (GoMechanic)** · *Jan 2026 – Present · Gurugram*
+- Sole full-time backend owner of **five Django/MongoDB services** for two months with no handover; closed **104 of 105 tickets** at a ~1.7-day median turnaround
+- Shipped a **backward-compatible cancellation-retention flow** (no app release needed) that retained hundreds of orders
+- Built an **idempotent cross-service callback queue** (Node.js → Django) for missed escalation calls, with every query plan index-backed
+- Fixed a **Razorpay settlement race** with an atomic unique-index claim (25 concurrent webhooks → 1 ledger entry) and added a **wallet guard across 51 write paths**
+- Found silent production failures from live data and cut **duplicate escalation tickets from 214 to 0**
+- Hardened **WhatsApp NPS/feedback** with idempotency guards and a staged 50% → 100% rollout; prototyping an **LLM + RAG template assistant**
+
+**AI/ML Engineer, Realcoderz** · *Sep 2025 – Dec 2025 · Noida*
+- Automated **5+ internal workflows** by integrating LLM APIs into DRF backend modules
+- Built a real-time **face-recognition verification** system with InsightFace embeddings and cosine similarity
+
+**Software Developer, Weboapp Discovery** · *Feb 2025 – Jul 2025 · Punjab*
+- Built an **HRMS platform with 20+ REST APIs** (Django, DRF, PostgreSQL) with JWT, token and session authentication
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📄 [AI Resume Parser](https://github.com/Shruutigupta/resume_parser)
-An API that turns raw resumes into structured candidate data.
-- Accepts **AES-encrypted** PDF/DOCX uploads, decrypts them and extracts the text (PyMuPDF, pdfminer, docx2txt)
-- Uses an **LLM (Groq)** to pull out name, contact details, skills, experience and education as clean JSON
-- Stores the original files on **Google Cloud Storage** and the results in **MySQL**; containerised with **Docker** and set up for **Cloud Build**
+### 📄 [AI Resume Parser & ATS Checker](https://github.com/Shruutigupta/resume_parser)
+A resume-parsing API that turns PDF/DOCX resumes into structured candidate data with an **LLM (Groq · Llama 3.3 70B)** and ranks candidates through **fuzzy skill matching**, with **90% agreement with manual shortlisting**. Uploads are **AES-encrypted**, files go to **Google Cloud Storage**, and the service ships with **Docker** and Cloud Build.
 
-`Django` `DRF` `Groq LLM` `GCS` `MySQL` `Docker`
+`Django` `DRF` `LLM` `Groq` `GCS` `MySQL` `Docker`
 
 ### 🧑‍💼 [HR Management System](https://github.com/Shruutigupta/HR-management-system)
-A complete hiring backend, from a candidate's application to their joining day.
-- **25+ REST APIs**: candidates, qualifications, tech areas, interviews, internships, selection and joining
-- **JWT authentication** with separate HR and interviewer roles and custom permissions
-- Search, filters, bulk delete, data export, and a **resume-match API** that scores candidates against a job. It cut manual shortlisting time by **~85%**
+A hiring backend that covers candidates, interviews, internships, and selection & joining. It has **JWT auth with HR and Interviewer roles**, automatic status updates through signals, email notifications, CSV export, and **OCR-based resume screening** (Tesseract + OpenCV).
 
-`Django` `DRF` `SimpleJWT` `PostgreSQL`
+`Django` `DRF` `SimpleJWT` `PostgreSQL` `OCR`
 
 ### 🤖 [RAG Chatbot](https://github.com/Shruutigupta/RAG_Chatbot)
-A chatbot that answers questions about your own CSV data, such as attendance and data-logger records.
-- Embeds the records with **Sentence-Transformers (all-MiniLM-L6-v2)** and indexes them in **FAISS**
-- Retrieves the most relevant rows and answers with **Llama 3.2 1B Instruct** running locally
-- Served through a **Django** chat endpoint, with logging across the pipeline
+Ask plain-English questions about large CSV logs. It is a from-scratch **RAG pipeline** using **Sentence-Transformers**, **FAISS** and a **local Llama 3.2** model, with hybrid (vector + keyword + numeric) retrieval served through Django.
 
-`Python` `Django` `FAISS` `Sentence-Transformers` `Llama 3.2` `RAG`
+`Python` `RAG` `FAISS` `Sentence-Transformers` `Llama 3.2` `Django`
+
+### 🔎 AI Job Discovery & Outreach Agent *(in progress)*
+A fully **local** job-search agent that discovers, deduplicates and ranks openings with an embedding prefilter and a **local LLM classifier**, at zero running cost. Outreach is **human-in-the-loop**: every email needs explicit approval bound to a content hash, and outcomes are tracked.
+
+`Python` `Ollama` `Playwright` `SQLite` `Gmail API`
 
 ---
 
@@ -44,20 +61,20 @@ A chatbot that answers questions about your own CSV data, such as attendance and
 
 | Area | Tools |
 |---|---|
-| **Backend** | Python, Django, Django REST Framework, Node.js |
-| **AI / ML** | RAG, FAISS, Sentence-Transformers, Hugging Face Transformers, Groq API, OCR (Tesseract) |
-| **Databases** | PostgreSQL, MySQL, SQLite |
-| **Auth & Security** | JWT, Token, Session & Basic auth, AES encryption |
-| **Cloud & DevOps** | AWS, Google Cloud Storage, Docker, Cloud Build, Linux (Ubuntu), Git |
-| **Frontend** | React.js, JavaScript, HTML, CSS, Bootstrap |
-| **Tools** | Postman, Figma |
+| **Languages** | Python, JavaScript, SQL, C++, C |
+| **Backend** | Django, Django REST Framework, Celery, Node.js |
+| **Databases** | MongoDB (aggregation pipelines, index design, query plans), PostgreSQL, MySQL, Redis |
+| **AI / ML** | LLM APIs, RAG, embeddings, semantic search, structured outputs, prompt design, Ollama, InsightFace, FAISS |
+| **Integrations** | Razorpay & WhatsApp webhooks, Gmail API, Google Cloud Storage |
+| **Engineering** | Idempotency & concurrency control, async task processing, backward-compatible API design, data migrations, RBAC, JWT/OAuth2, query optimization, production RCA, automated testing |
+| **Tools** | Git, GitHub, GitLab, Jira, Postman, pgAdmin, Docker, Playwright |
 
 ---
 
-## 🌱 Currently
+## 🎓 Education
 
-- 🔭 Building smarter resume screening with **NLP and LLMs**
-- 📈 Learning **scalable API deployment, monitoring and observability**
-- 🤝 Open to **backend and AI-backend roles**, and to collaborating on Django or RAG projects
+**Master of Computer Applications (MCA)**, Lovely Professional University · *2023 – 2025* · CGPA **9.0 / 10**
+
+---
 
 <p align="center"><i>Let's connect on <a href="https://www.linkedin.com/in/shruutiguptaa/">LinkedIn</a></i></p>
