@@ -98,18 +98,6 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/Shruutigupta?tab=repositories" target="_blank" rel="noreferrer"><img src="https://github-readme-stats.vercel.app/api?username=Shruutigupta&show_icons=true&hide_border=true" alt="GitHub stats" height="165" /></a>
-  <a href="https://github.com/Shruutigupta?tab=repositories" target="_blank" rel="noreferrer"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruutigupta&layout=compact&hide_border=true" alt="Top languages" height="165" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Shruutigupta" target="_blank" rel="noreferrer"><img src="https://streak-stats.demolab.com?user=Shruutigupta&hide_border=true" alt="GitHub streak" /></a>
-</p>
-
----
-
 ## 🎓 Education
 
 **Master of Computer Applications (MCA)**, Lovely Professional University · *2023 – 2025* · CGPA **9.0 / 10**
