@@ -59,6 +59,12 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
 
 ## 🛠 Tech Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,cpp,django,nodejs,mongodb,postgres,mysql,redis&perline=9" alt="Python, JavaScript, C++, Django, Node.js, MongoDB, PostgreSQL, MySQL, Redis" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,gcp,git,github,gitlab,postman&perline=6" alt="Docker, Google Cloud, Git, GitHub, GitLab, Postman" />
+</p>
+
 | Area | Tools |
 |---|---|
 | **Languages** | Python, JavaScript, SQL, C++, C |
@@ -77,4 +83,7 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
 
 ---
 
-<p align="center"><i>Let's connect on <a href="https://www.linkedin.com/in/shruutiguptaa/">LinkedIn</a></i></p>
+<h3 align="center">Connect with me</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/shruutiguptaa/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" /></a>
+</p>
