@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Shruti Gupta 👋</h1>
-<h3 align="center">Backend Engineer @ Spinny (GoMechanic) · Python · Django · DRF · Celery · MongoDB · Applied LLM/RAG</h3>
+<h3 align="center">Backend Engineer @ Spinny · Python · Django · DRF · Celery · MongoDB · Applied LLM/RAG</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shruutiguptaa/"><img src="https://img.shields.io/badge/LinkedIn-shruutiguptaa-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/SDE-Spinny%20(GoMechanic)-2ea44f?style=flat" alt="SDE at Spinny">
+  <img src="https://img.shields.io/badge/SDE-Spinny-2ea44f?style=flat" alt="SDE at Spinny">
   <img src="https://img.shields.io/badge/Based%20in-Gurugram%2C%20India-555?style=flat" alt="Gurugram, India">
   <img src="https://img.shields.io/badge/MCA-LPU%20·%20CGPA%209.0-8A2BE2?style=flat" alt="MCA, LPU">
 </p>
@@ -16,7 +16,7 @@ I care about the things that keep production calm: **idempotency and concurrency
 
 ## 💼 Experience
 
-**Software Development Engineer, Spinny (GoMechanic)** · *Jan 2026 – Present · Gurugram*
+**Software Development Engineer, Spinny** · *Jan 2026 – Present · Gurugram*
 - Sole full-time backend owner of **five Django/MongoDB services** for two months with no handover; closed **104 of 105 tickets** at a ~1.7-day median turnaround
 - Shipped a **backward-compatible cancellation-retention flow** (no app release needed) that retained hundreds of orders
 - Built an **idempotent cross-service callback queue** (Node.js → Django) for missed escalation calls, with every query plan index-backed
