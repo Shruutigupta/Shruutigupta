@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/SDE-Spinny-2ea44f?style=flat" alt="SDE at Spinny">
   <img src="https://img.shields.io/badge/Based%20in-Gurugram%2C%20India-555?style=flat" alt="Gurugram, India">
   <img src="https://img.shields.io/badge/MCA-LPU%20·%20CGPA%209.0-8A2BE2?style=flat" alt="MCA, LPU">
+  <img src="https://komarev.com/ghpvc/?username=Shruutigupta&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
 </p>
 
 I'm a backend engineer with **~2 years** of experience designing, owning and running **production systems** in Python, Django, DRF, Celery and MongoDB at **consumer scale** (millions of orders and leads), plus hands-on **LLM / RAG** work.
@@ -77,6 +78,18 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shruutigupta&show_icons=true&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruutigupta&layout=compact&hide_border=true" alt="Top languages" height="165" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Shruutigupta&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
 ## 🎓 Education
 
 **Master of Computer Applications (MCA)**, Lovely Professional University · *2023 – 2025* · CGPA **9.0 / 10**
@@ -86,4 +99,6 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
 <h3 align="center">Connect with me</h3>
 <p align="center">
   <a href="https://www.linkedin.com/in/shruutiguptaa/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" /></a>
+  &nbsp;
+  <a href="mailto:shrutidollygupta@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="40" /></a>
 </p>
