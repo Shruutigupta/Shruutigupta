@@ -3,10 +3,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shruutiguptaa/"><img src="https://img.shields.io/badge/LinkedIn-shruutiguptaa-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/SDE-Spinny-2ea44f?style=flat" alt="SDE at Spinny">
-  <img src="https://img.shields.io/badge/Based%20in-Gurugram%2C%20India-555?style=flat" alt="Gurugram, India">
-  <img src="https://img.shields.io/badge/MCA-LPU%20·%20CGPA%209.0-8A2BE2?style=flat" alt="MCA, LPU">
-  <img src="https://komarev.com/ghpvc/?username=Shruutigupta&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+  <a href="https://www.spinny.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/SDE-Spinny-2ea44f?style=flat" alt="SDE at Spinny"></a>
+  <a href="https://www.linkedin.com/in/shruutiguptaa/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Based%20in-Gurugram%2C%20India-555?style=flat" alt="Gurugram, India"></a>
+  <a href="https://www.lpu.in" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MCA-LPU%20·%20CGPA%209.0-8A2BE2?style=flat" alt="MCA, LPU"></a>
+  <a href="https://github.com/Shruutigupta" target="_blank" rel="noreferrer"><img src="https://komarev.com/ghpvc/?username=Shruutigupta&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"></a>
 </p>
 
 I'm a backend engineer with **~2 years** of experience designing, owning and running **production systems** in Python, Django, DRF, Celery and MongoDB at **consumer scale** (millions of orders and leads), plus hands-on **LLM / RAG** work.
@@ -61,9 +61,22 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,cpp,django,nodejs,mongodb,postgres,mysql,redis&perline=9" alt="Python, JavaScript, C++, Django, Node.js, MongoDB, PostgreSQL, MySQL, Redis" />
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="48" height="48" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="48" height="48" /></a>
+  <a href="https://isocpp.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="48" height="48" /></a>
+  <a href="https://www.djangoproject.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=django" alt="Django" title="Django" width="48" height="48" /></a>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48" /></a>
+  <a href="https://www.mongodb.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="48" height="48" /></a>
+  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="48" height="48" /></a>
+  <a href="https://www.mysql.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="48" height="48" /></a>
+  <a href="https://redis.io" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=redis" alt="Redis" title="Redis" width="48" height="48" /></a>
   <br/>
-  <img src="https://skillicons.dev/icons?i=docker,gcp,git,github,gitlab,postman&perline=6" alt="Docker, Google Cloud, Git, GitHub, GitLab, Postman" />
+  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" /></a>
+  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" title="Google Cloud" width="48" height="48" /></a>
+  <a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48" /></a>
+  <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48" /></a>
+  <a href="https://gitlab.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=gitlab" alt="GitLab" title="GitLab" width="48" height="48" /></a>
+  <a href="https://www.postman.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="48" height="48" /></a>
 </p>
 
 | Area | Tools |
@@ -81,11 +94,11 @@ A fully **local** job-search agent that discovers, deduplicates and ranks openin
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shruutigupta&show_icons=true&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruutigupta&layout=compact&hide_border=true" alt="Top languages" height="165" />
+  <a href="https://github.com/Shruutigupta?tab=repositories" target="_blank" rel="noreferrer"><img src="https://github-readme-stats.vercel.app/api?username=Shruutigupta&show_icons=true&hide_border=true" alt="GitHub stats" height="165" /></a>
+  <a href="https://github.com/Shruutigupta?tab=repositories" target="_blank" rel="noreferrer"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruutigupta&layout=compact&hide_border=true" alt="Top languages" height="165" /></a>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shruutigupta&hide_border=true" alt="GitHub streak" />
+  <a href="https://github.com/Shruutigupta" target="_blank" rel="noreferrer"><img src="https://streak-stats.demolab.com?user=Shruutigupta&hide_border=true" alt="GitHub streak" /></a>
 </p>
 
 ---
