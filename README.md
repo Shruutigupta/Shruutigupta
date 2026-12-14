@@ -30,7 +30,7 @@ I care about the things that keep production calm: **idempotency and concurrency
 - Built a real-time **face-recognition verification** system with InsightFace embeddings and cosine similarity
 
 **Software Developer, Weboapp Discovery** · *Feb 2025 – Jul 2025 · Punjab*
-- Built an **HRMS platform with 20+ REST APIs** (Django, DRF, PostgreSQL) with JWT, token and session authentication
+- Built an **HRMS platform with 25+ REST APIs** (Django, DRF, PostgreSQL) with JWT, token and session authentication
 
 ---
 
